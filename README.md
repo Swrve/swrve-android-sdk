@@ -7,7 +7,7 @@ This native Android SDK will enable your app to use all of these features.
 
 Getting started
 ---------------
-Have a look at the quick integration guide at http://docs.swrve.com/developer-documentation/integration/android/
+Have a look at the quick integration guide at https://docs.messagegears.com/swrve-android
 
 Installation
 ------------

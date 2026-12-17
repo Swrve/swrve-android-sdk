@@ -48,7 +48,7 @@ SwrveSDK.event("notification_permission_request")
 - **Ask for permission at the right moment.** Android stops showing the prompt after the user declines twice, so a denial is close to permanent. Send the trigger event after your UI has explained why you want notifications, not on first launch.
 - **Which is why permission is usually asked for with an in-app message rather than app code.** A campaign can ask at a moment that makes sense, in your own words, with a button that requests notification permission — and a later campaign can send users who have already declined straight to their notification settings. Both are configured in the dashboard, so your app needs no permission handling of its own. The button in this sample is a shortcut so you can test push without setting up a campaign.
 - **The small icon must be a silhouette.** Android renders it as a mask in the status bar, so a full-colour logo appears as a solid blob.
-- **For Huawei (HMS) instead of FCM**, use the `swrve-huawei` artifact and follow the Huawei tab of the [Android integration guide](https://docs.swrve.com/developer-documentation/integration/android/).
+- **For Huawei (HMS) instead of FCM**, use the `swrve-huawei` artifact and follow the Huawei tab of the [Android integration guide](https://docs.messagegears.com/swrve-android).
 - **This sample assumes Swrve owns push handling.** If your app already has its own `FirebaseMessagingService`, this setup does not apply — only one service can own the FCM messaging intent. See [MultiplePushProvidersSample](../MultiplePushProvidersSample/).
 - **Credentials here are sample-grade.** Hardcoding an API key in source is fine for a sample and wrong for a real app — load it from your build configuration or a secure config provider.
 
