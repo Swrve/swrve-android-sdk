@@ -9,6 +9,8 @@ Getting started
 ---------------
 Have a look at the quick integration guide at https://docs.messagegears.com/swrve-android
 
+The guide is also available as Markdown, at https://docs.messagegears.com/swrve-android.md. If you use an AI coding assistant, see [Using an AI coding assistant](https://docs.messagegears.com/swrve-using-an-ai-coding-assistant) to point it at the current guide.
+
 Installation
 ------------
 The SDK is published to Maven Central in three flavors. Add the one matching your push provider to your app's `build.gradle`:
@@ -23,6 +25,18 @@ implementation 'com.swrve.sdk.android:swrve-huawei:12.4.0'
 // No push support
 implementation 'com.swrve.sdk.android:swrve:12.4.0'
 ```
+
+Use an exact version, not a range such as `12.+`. To check the latest version, see the `<release>` element in the [swrve-firebase metadata on Maven Central](https://repo1.maven.org/maven2/com/swrve/sdk/android/swrve-firebase/maven-metadata.xml). Some Maven search sites show an older version as the latest.
+
+Push notifications
+------------------
+A push integration can build and run while its notifications never display. Adding the SDK isn't enough on its own. Your app also needs:
+
+- **A default notification channel** in `SwrveNotificationConfig`. The SDK doesn't create one, and without it Swrve push notifications don't display on Android 8.0 and later.
+- **A monochrome small icon.** A full-color icon displays as a solid white shape in the status bar.
+- **A notification permission request.** On Android 13 and later, notifications don't display until the user grants permission.
+
+For the full steps, see [Push notifications](https://docs.messagegears.com/swrve-android#push-notifications). To confirm your integration is complete, see [Check your push integration](https://docs.messagegears.com/swrve-android#check-your-push-integration).
 
 Requirements
 ------------
