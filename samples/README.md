@@ -13,7 +13,7 @@ part of this repository needs to be built first.
 
 The samples target a higher `minSdk` than the SDK does, so they can use Jetpack Compose. See each
 sample's `app/build.gradle` for its actual values, and the [Android integration
-guide](https://docs.swrve.com/developer-documentation/integration/android/) for the SDK's own
+guide](https://docs.messagegears.com/swrve-android) for the SDK's own
 supported versions.
 
 To build a sample against local SDK source instead of the published artifact,
