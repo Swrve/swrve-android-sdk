@@ -1,42 +1,11 @@
-What is Swrve
--------------
-Swrve is a single integrated platform delivering everything you need to drive mobile engagement and create valuable consumer relationships on mobile.  
-This native Android SDK will enable your app to use all of these features.
+This branch is out of date
+--------------------------
+The `master` branch holds a 2015 version of the Swrve Android SDK and is no longer maintained. Don't use it for a new integration.
+
+The current SDK and its README are on this repository's default branch: https://github.com/Swrve/swrve-android-sdk
 
 Getting started
 ---------------
-Have a look at the quick integration guide at http://docs.swrve.com/developer-documentation/37926233/
+Follow the Android integration guide at https://docs.messagegears.com/swrve-android
 
-Requirements
-------------
-### Android 2.3.3+
-The SDK supports Android 2.3.3+ but will handle older versions with a dummy SDK.
-
-### Gradle (distributed with the SDK)
-Used to build the SDK and its dependencies.
-
-How to run the demo
--------------------
-Import the SwrveSDKDemo project into your IDE and replace YOUR_APP_ID and YOUR_API_KEY with the values provided by Swrve. Run as a normal Android application on your device or emulator.
-
-How to build the SDK
---------------------
-To build the Swrve AAR library, run the following command from the SwrveSDK folder:
-`../gradlew clean build assemble`
-This will generate the AAR library in the build/outputs/aar folder. Use the `google` AAR for push related campaigns.
-
-Contributing
-------------
-We would love to see your contributions! Follow these steps:
-
-1. Fork this repository.
-2. Create a branch (`git checkout -b my_awesome_feature`)
-3. Commit your changes (`git commit -m "Awesome feature"`)
-4. Push to the branch (`git push origin my_awesome_feature`)
-5. Open a Pull Request.
-
-License
--------
-© Copyright Swrve Mobile Inc or its licensors. Distributed under the [Apache 2.0 License](LICENSE).  
-Google Play Services Library Copyright © 2012 The Android Open Source Project. Licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0).  
-Gradle Copyright © 2007-2011 the original author or authors. Licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0).
+The guide is also available as Markdown, at https://docs.messagegears.com/swrve-android.md. If you use an AI coding assistant, see [Using an AI coding assistant](https://docs.messagegears.com/swrve-using-an-ai-coding-assistant) to point it at the current guide.
